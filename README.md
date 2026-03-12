@@ -1,16 +1,54 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Adil Ansari</h1>
+<h3 align="center">🚀 MERN Stack Developer | React Specialist | UI Lover</h3>
 
-<!--
-**adilansari3575/adilansari3575** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+🔥 Programmer by logic • Hacker by curiosity  
+💡 Building Premium Dashboards & Systems  
+📚 Code • Learn • Build • Repeat  
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Connect With Me
+
+<p align="center">
+<a href="https://instagram.com/yourid"><img src="https://img.shields.io/badge/Instagram-Click-pink"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Portfolio-ComingSoon-green"/></a>
+<a href="#"><img src="https://img.shields.io/badge/LinkedIn-Click-blue"/></a>
+</p>
+
+---
+
+## 💻 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,mongodb,tailwind,firebase,git,github,vscode"/>
+
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=adilansari3575&show_icons=true&theme=tokyonight"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=adilansari3575&theme=tokyonight"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+⭐ School Management System  
+⭐ E-Commerce MERN  
+⭐ Premium Portfolio  
+⭐ Facebook Clone  
+⭐ Attendance Dashboard  
+
+---
+
+<img src="https://komarev.com/ghpvc/?username=adilansari3575&color=blue"/>
