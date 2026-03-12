@@ -52,3 +52,5 @@
 ---
 
 <img src="https://komarev.com/ghpvc/?username=adilansari3575&color=blue"/>
+
+![snake gif](https://github.com/adilansari3575/adilansari3575/blob/output/github-contribution-grid-snake.svg)
