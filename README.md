@@ -1,11 +1,16 @@
 <h1 align="center">Hi 👋, I'm Adil Ansari</h1>
-<h3 align="center">🚀 MERN Stack Developer | React Specialist | UI Lover</h3>
 
 <p align="center">
-🔥 Programmer by logic • Hacker by curiosity  
-💡 Building Premium Dashboards & Systems  
-📚 Code • Learn • Build • Repeat  
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&color=00F7FF&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer;React+UI+Specialist;Building+Premium+Dashboards;Always+Learning+New+Tech"/>
 </p>
+
+---
+
+## 🚀 About Me
+
+💡 Programmer by logic • Hacker by curiosity
+🔥 Building School Management Systems & Premium UI
+📚 Code • Learn • Build • Repeat
 
 ---
 
@@ -22,9 +27,7 @@
 ## 💻 Tech Stack
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,mongodb,tailwind,firebase,git,github,vscode"/>
-
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mongodb,tailwind,firebase,git,github,vscode,figma"/>
 </p>
 
 ---
@@ -33,24 +36,43 @@
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=adilansari3575&show_icons=true&theme=tokyonight"/>
-</p>
-
-<p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=adilansari3575&theme=tokyonight"/>
 </p>
 
 ---
 
+## 🌍 Most Used Languages
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adilansari3575&layout=compact&theme=tokyonight"/>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=adilansari3575&theme=tokyonight&no-frame=true&row=1"/>
+</p>
+
+---
+
+## 📈 Activity Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=adilansari3575&theme=tokyo-night"/>
+
+---
+
 ## 🚀 Featured Projects
 
-⭐ School Management System  
-⭐ E-Commerce MERN  
-⭐ Premium Portfolio  
-⭐ Facebook Clone  
-⭐ Attendance Dashboard  
+⭐ School Management System
+⭐ MERN E-Commerce
+⭐ Premium Portfolio
+⭐ Facebook Clone
+⭐ Attendance Dashboard
 
 ---
 
 <img src="https://komarev.com/ghpvc/?username=adilansari3575&color=blue"/>
 
-![snake gif](https://github.com/adilansari3575/adilansari3575/blob/output/github-contribution-grid-snake.svg)
+![snake gif](https://raw.githubusercontent.com/adilansari3575/adilansari3575/output/snake.svg)
